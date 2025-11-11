@@ -1,0 +1,266 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: rgb(4, 38, 11);
+    color: white;
+}
+.header h1{
+    font-size: 20px;
+}
+.list{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+
+}
+.btn1{
+    width: 90px;
+    height: 30px;
+    background-color: rgb(225, 217, 217);
+    color: rgb(2, 11, 20);
+    border: none;
+}
+
+
+.text{
+    text-align: center;
+}
+.text h1{
+    font-size: 90px;
+font-family: 'Times New Roman', Times, serif;
+}
+
+.text p{
+    font-size: 30px;
+    font-style: italic;
+}
+
+.bom{
+    width: 150px;
+    height: 50px;
+    color: rgb(30, 2, 2);
+    border: none;
+    margin: 10px;
+
+}
+.bom:hover{
+    background-color: darkgreen;
+    color: aliceblue;
+}
+.body{
+    display: flex;
+    justify-content: space-around;
+    margin: 20px;
+
+}
+
+.image img{
+    width: 500px;
+    height: 500px;
+    
+}
+.bton{
+    width: 100px;
+    height: 30px;
+    background-color: darkgreen;
+    color: aliceblue;
+    border: none;
+    margin: 20px;
+
+}
+.image h1{
+    font-size: 40px;
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode',
+ Geneva, Verdana, sans-serif
+ ;}
+
+.image p{
+margin: 10px;}
+    
+
+.info{
+    display: flex;
+    justify-content: space-around;
+    margin: 100px;
+}
+.tect{
+    width: 50%;
+    background-color: antiquewhite;
+    padding: 30px;
+}
+
+.tect h2{
+    font-size: 60px;
+}
+.tect p{
+    font-size: 30px;
+    padding: 20px;
+}
+
+.spam{
+    background-image: url('https://i.pinimg.com/1200x/4d/12/ee/4d12ee3d2f115113af6d49ee928ef92a.jpg');
+    background-position: center;
+background-size: cover;
+background-repeat: no-repeat;
+height: 90vh;
+position: relative;
+margin: 39px;
+
+
+}
+.spam p{
+    font-size: 40px;
+    color: aliceblue;
+    padding: 70px;
+}
+ .rudis{
+        display: flex;
+
+ }
+
+
+.rudis img{
+background-color: bisque;   
+ border-radius: 4500px 80px 700px 6600px;
+ margin: 20px;
+}
+ 
+.box{
+    background-color: rgb(218, 169, 169);
+    padding: 40px;
+    color: aliceblue;
+}
+.box{
+    display: flex;
+    background-color: brown;
+} 
+.boxs{
+     background-color: rgb(15, 88, 12);
+     color: aliceblue;
+     width: 300px;
+     height: 160px;
+     border-radius: 30px;
+     margin-top: 30px;
+}
+.boxs h1 i{
+    font: optional 100px;
+    padding: 20px;
+padding-right: 50px;
+}
+
+
+.boxs h1{
+    font-size: 50px;
+    padding-left: 40px;
+}
+.kaniskuhayo{
+    display: grid;
+    grid-template-columns: 300px 200px  ;
+    gap: 20px;
+margin-left: 70px;}
+ .zero{
+    font-size: 100px;
+    margin-left: 100px;
+    color: darkgreen;
+    margin-bottom: 600px;
+ }
+ .zero p{
+    font-size: 20px;
+   width: 500px;
+}
+
+
+
+
+.alldiv{
+    display: flex;
+    justify-content: space-around;
+    color: aliceblue;
+    padding: 70px;
+}
+.all {
+    background-color: rgb(12, 63, 46);
+    width: 100%;
+    height: 300px;
+    color: aliceblue;
+}
+.end i{
+    display: flex;
+    justify-content: space-around;
+    color: aliceblue;
+}
+.end p{
+    margin-bottom: 20px;
+    color: white;
+}
+.end i{
+  color: aliceblue;
+    margin-top: 20px;
+}
+.div1{
+    color: aliceblue;
+}
+.div1 input{
+    padding: 10px;
+    width: 400px;
+    padding: 20px;
+    margin: 20px;
+
+
+}
+.div1 h4{
+    font-size: 50px;
+    padding-left: 20px;
+}
+
+
+
+
+.header nav ul a{
+    color: aliceblue;
+    color: white;
+    margin: 30px;
+    list-style: none;
+}
+
+
+
+.bo{
+    font-size: 100px;
+    text-align: center;
+    background-color: darkgreen;
+    color: white;
+    margin: 20px;
+}
+.swr{
+    display: flex;
+    justify-content: space-around;
+    margin: 50px;
+}
+.swr img{
+    width: 400px;
+    margin-left: 70px;
+border-radius: 30px;}
+.swr p{
+    padding: 40px;
+    width: 2000px;
+    font-size: 20px;
+
+}
+.bin{
+    text-align: center;
+    width: 400px;
+    height: 400px;
+    color: aquamarine;
+text-align: center;   
+ margin: 20px;
+ background-color: cadetblue;
+ border: none;
+ margin-left: 100px;
+    
+}
